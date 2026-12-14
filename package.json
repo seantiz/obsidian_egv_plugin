@@ -11,7 +11,7 @@
 	"author": "Sean McGhee",
 	"license": "MIT",
 	"devDependencies": {
-		"@types/node": "^25.9.13",
+		"@types/node": "^26.6.12",
 		"esbuild": "^0.28.2",
 		"obsidian": "^1.16.0",
 		"tslib": "^2.9.1",
